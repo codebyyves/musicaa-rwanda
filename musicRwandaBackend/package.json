@@ -1,0 +1,53 @@
+{
+    "name": "musicarwanda-backend",
+    "version": "1.0.0",
+    "description": "musicaRwanda backend - a platform dedicated to Rwandan artists. Owner: Yves Niyonshuti (Kigali, Rwanda). Hybrid MySQL (users) + MongoDB (media).",
+    "type": "module",
+    "main": "src/index.js",
+    "scripts": {
+        "dev": "nodemon -r dotenv/config src/index.js",
+        "start": "node -r dotenv/config src/index.js",
+        "check": "node --check src/index.js",
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "prod": "bun run src/index.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/rounakkumarsingh/youtube-backend.git"
+    },
+    "author": "Yves Niyonshuti",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/rounakkumarsingh/youtube-backend/issues"
+    },
+    "homepage": "https://github.com/rounakkumarsingh/youtube-backend#readme",
+    "keywords": [
+        "musicaRwanda",
+        "rwanda",
+        "music",
+        "express",
+        "mysql",
+        "mongodb"
+    ],
+    "devDependencies": {
+        "eslint": "^9.12.0",
+        "nodemon": "^3.1.7",
+        "prettier": "^3.3.3"
+    },
+    "dependencies": {
+        "@arcjet/node": "^1.0.0-alpha.34",
+        "bcrypt": "^5.1.1",
+        "cloudinary": "^2.5.1",
+        "cookie-parser": "^1.0.0",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.5",
+        "express": "^4.21.0",
+        "jsonwebtoken": "^9.0.2",
+        "mongoose": "^8.9.5",
+        "mongoose-aggregate-paginate-v2": "^1.1.2",
+        "multer": "^1.4.5-lts.1",
+        "mysql2": "^3.26.4",
+        "resend": "^4.0.1",
+        "sequelize": "^6.37.8"
+    }
+}
